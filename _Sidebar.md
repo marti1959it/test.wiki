@@ -1,2 +1,2 @@
-* [[Installazione]]
+[[Installazione]]
  * [[[Installazione#Contributori]]]
